@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="t d"><title id="t">Notes become a CV with a source for every line</title><desc id="d">Facts are highlighted in rough notes, then appear as CV lines tagged with the ID of the fact behind them.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.hl{transform-box:fill-box;transform-origin:0 50%;animation:sweep .5s cubic-bezier(0.23,1,0.32,1) both}
+.ln{animation:enter .5s cubic-bezier(0.23,1,0.32,1) both}
+.tag{transform-box:fill-box;transform-origin:0 50%;animation:pop .4s cubic-bezier(0.23,1,0.32,1) both}
+@keyframes sweep{from{transform:scaleX(0)}}
+@keyframes enter{from{opacity:0;transform:translateX(-14px)}}
+@keyframes pop{from{opacity:0;transform:scale(.92)}}
+@keyframes fade{from{opacity:0}}
+.hl.d0{animation-delay:0.80s}.ln.d0{animation-delay:1.15s}.tag.d0{animation-delay:1.35s}
+.hl.d1{animation-delay:1.70s}.ln.d1{animation-delay:2.05s}.tag.d1{animation-delay:2.25s}
+.hl.d2{animation-delay:2.60s}.ln.d2{animation-delay:2.95s}.tag.d2{animation-delay:3.15s}
+.hl.d3{animation-delay:3.50s}.ln.d3{animation-delay:3.85s}.tag.d3{animation-delay:4.05s}
+@media (prefers-reduced-motion:reduce){.hl,.ln,.tag{animation-name:fade}}</style>
+<rect width="960" height="500" rx="20" fill="#17233A"/>
+<text x="48" y="48" font-size="17" fill="#C9D3E3" font-weight="600" >Your notes</text><text x="452" y="48" font-size="17" fill="#C9D3E3" font-weight="600" >Your CV</text><text x="912" y="48" font-size="17" fill="#C9D3E3" font-weight="600" text-anchor="end">Source fact</text>
+<g transform="rotate(-1.5 208 270)"><rect x="48" y="72" width="340" height="372" rx="6" fill="#FFFDF5"/>
+<text x="74" y="122" font-size="16" fill="#5B6678" font-weight="400" >audit intern, KAP Sidrap, jan-apr 2026</text>
+<rect class="hl d0" x="68" y="152" width="230" height="26" rx="3" fill="#FFE066"/>
+<text x="74" y="170" font-size="16" fill="#17233A" font-weight="500" textLength="218" lengthAdjust="spacingAndGlyphs">checked vouching for 3 clients</text>
+<text x="74" y="218" font-size="16" fill="#5B6678" font-weight="400" >treasurer of the student assoc. 2024</text>
+<rect class="hl d1" x="68" y="248" width="216" height="26" rx="3" fill="#9BE8C4"/>
+<text x="74" y="266" font-size="16" fill="#17233A" font-weight="500" textLength="204" lengthAdjust="spacingAndGlyphs">managed Rp 45 million cash</text>
+<text x="74" y="314" font-size="16" fill="#5B6678" font-weight="400" >tax volunteer at the campus tax center</text>
+<rect class="hl d2" x="68" y="344" width="258" height="26" rx="3" fill="#A9D3FF"/>
+<text x="74" y="362" font-size="16" fill="#17233A" font-weight="500" textLength="246" lengthAdjust="spacingAndGlyphs">helped 60 people file taxes online</text>
+<rect class="hl d3" x="68" y="392" width="220" height="26" rx="3" fill="#FFC2D1"/>
+<text x="74" y="410" font-size="16" fill="#17233A" font-weight="500" textLength="208" lengthAdjust="spacingAndGlyphs">accounting degree, GPA 3.71</text>
+</g>
+<rect x="452" y="72" width="400" height="392" rx="6" fill="#fff"/>
+<text x="652" y="112" font-size="23" fill="#17233A" font-weight="700" text-anchor="middle">Nadia Putri Lestari</text><text x="652" y="134" font-size="12.5" fill="#5B6678" font-weight="400" text-anchor="middle">Makassar, Indonesia  |  nadia.lestari@example.com</text>
+<text x="476" y="168" font-size="12.5" fill="#17233A" font-weight="700" letter-spacing="1">EXPERIENCE</text><path d="M476 175H828" stroke="#17233A" stroke-width="1"/><text x="476" y="195" font-size="14.5" fill="#17233A" font-weight="600" >Audit Intern, KAP Sidrap &amp; Rekan</text><text x="828" y="195" font-size="12.5" fill="#5B6678" font-weight="400" text-anchor="end">Jan – Apr 2026</text>
+<text x="476" y="252" font-size="12.5" fill="#17233A" font-weight="700" letter-spacing="1">VOLUNTEER</text><path d="M476 259H828" stroke="#17233A" stroke-width="1"/><text x="476" y="279" font-size="14.5" fill="#17233A" font-weight="600" >Treasurer, Student Association</text><text x="828" y="279" font-size="12.5" fill="#5B6678" font-weight="400" text-anchor="end">Jan – Dec 2024</text><text x="476" y="334" font-size="14.5" fill="#17233A" font-weight="600" >Tax Volunteer, Tax Center</text><text x="828" y="334" font-size="12.5" fill="#5B6678" font-weight="400" text-anchor="end">Feb – Apr 2025</text>
+<text x="476" y="391" font-size="12.5" fill="#17233A" font-weight="700" letter-spacing="1">EDUCATION</text><path d="M476 398H828" stroke="#17233A" stroke-width="1"/><text x="476" y="418" font-size="14.5" fill="#17233A" font-weight="600" >Bachelor of Accounting</text><text x="828" y="418" font-size="12.5" fill="#5B6678" font-weight="400" text-anchor="end">Aug 2026</text>
+<g class="ln d0"><circle cx="481" cy="214" r="2.2" fill="#17233A"/><text x="491" y="219" font-size="14.5" fill="#17233A" font-weight="400" >Assisted in checking evidence for 3 clients</text></g>
+<g class="tag d0"><rect x="840" y="200" width="72" height="28" rx="14" fill="#FFE066"/><text x="876" y="219" font-size="14.5" fill="#17233A" font-weight="700" text-anchor="middle">E1.1</text></g>
+<g class="ln d1"><circle cx="481" cy="298" r="2.2" fill="#17233A"/><text x="491" y="303" font-size="14.5" fill="#17233A" font-weight="400" >Managed cash of Rp 45 million</text></g>
+<g class="tag d1"><rect x="840" y="284" width="72" height="28" rx="14" fill="#9BE8C4"/><text x="876" y="303" font-size="14.5" fill="#17233A" font-weight="700" text-anchor="middle">V1.1</text></g>
+<g class="ln d2"><circle cx="481" cy="353" r="2.2" fill="#17233A"/><text x="491" y="358" font-size="14.5" fill="#17233A" font-weight="400" >Helped 60 taxpayers file annual returns online</text></g>
+<g class="tag d2"><rect x="840" y="339" width="72" height="28" rx="14" fill="#A9D3FF"/><text x="876" y="358" font-size="14.5" fill="#17233A" font-weight="700" text-anchor="middle">V2.1</text></g>
+<g class="ln d3"><circle cx="481" cy="437" r="2.2" fill="#17233A"/><text x="491" y="442" font-size="14.5" fill="#17233A" font-weight="400" >GPA: 3.71/4.00</text></g>
+<g class="tag d3"><rect x="840" y="423" width="72" height="28" rx="14" fill="#FFC2D1"/><text x="876" y="442" font-size="14.5" fill="#17233A" font-weight="700" text-anchor="middle">ED1.1</text></g>
+</svg>
