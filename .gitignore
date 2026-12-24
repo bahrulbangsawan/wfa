@@ -1,0 +1,7 @@
+# personal data: never commit
+/wfa-master.md
+CV_*
+/cv.json
+/out/
+__pycache__/
+.DS_Store

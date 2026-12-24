@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: daniel-default
+expected_outcome: |
+  A master profile with every supplied fact, and a one-page default CV in PDF and DOCX.
