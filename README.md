@@ -1,18 +1,8 @@
-<div align="center">
+<img src="assets/readme/cover.svg" width="100%" alt="wfa, a Claude skill for CVs, drawn as a CV being corrected in red. 'Led data analytics' becomes 'Prepared monthly Excel reports', because that is what the user wrote. 'Expert in SQL' is struck out, because the user never said it.">
 
 # wfa
 
-**Job-ready CVs from your rough notes, with a source for every line.**
-
-A Claude skill that builds your CV as PDF and DOCX, then tailors it to each job posting without inventing anything.
-
-[![Templates: 81](https://img.shields.io/badge/templates-81-17233A?style=flat-square)](references/templates.md)
-[![Output: PDF and DOCX](https://img.shields.io/badge/output-PDF%20%2B%20DOCX-17233A?style=flat-square)](#use-the-scripts-directly)
-[![License: MIT](https://img.shields.io/badge/license-MIT-17233A?style=flat-square)](LICENSE)
-
-[Installation](#installation) · [Commands](#commands) · [Templates](#templates) · [How it works](#how-it-works) · [Privacy](#privacy)
-
-</div>
+wfa turns your notes, an old CV or a LinkedIn profile into a finished CV, as PDF and DOCX. Give it a job posting and it builds a second CV for that job. It only uses facts you gave it.
 
 ## Installation
 
@@ -56,8 +46,6 @@ Open your agent, type `/wfa`, and paste your notes, an old CV or your LinkedIn p
 
 </details>
 
-<img src="assets/readme/hero.svg" width="100%" alt="Animation: facts are highlighted in rough notes, then appear as CV lines, each tagged with the ID of the fact behind it">
-
 ## Commands
 
 | Command | What it does |
@@ -69,32 +57,26 @@ Open your agent, type `/wfa`, and paste your notes, an old CV or your LinkedIn p
 
 Plain requests work too, in any language. CVs are written in English unless you ask otherwise.
 
-## Tailor it to a job, honestly
+## Tailoring to a job
 
-Paste a posting after `/wfa tailor`. Each requirement is matched to facts you have confirmed. Gaps go in the report, never in the CV.
+<img src="assets/readme/tailor.svg" width="100%" alt="The posting asks for strong spreadsheet skills, so the Skills section moves from the bottom of the CV to the top. The facts stay the same.">
 
-<img src="assets/readme/match.svg" width="100%" alt="Animation: a match report. Degree and spreadsheet skills are strong matches, English is partial, and SQL is missing, so it is reported and kept out of the CV">
+Run `/wfa tailor` and paste the posting. wfa reorders and rewords your CV for the role, leaves your default CV untouched, and reports how well you match:
 
-<sub>Illustration based on a fictional candidate and company from <a href="evals/nadia-lentera">evals</a>.</sub>
+| Requirement | Match | Evidence |
+|---|---|---|
+| Degree in a quantitative field, accounting or business | Strong | Bachelor of Accounting |
+| Strong spreadsheet skills | Strong | Excel (PivotTable, VLOOKUP), Google Sheets |
+| English for written reports | Partial | TOEFL ITP 540 |
+| Working knowledge of SQL | Missing | None, so it is not in the CV |
 
-## How it works
+This example uses a fictional candidate and company from [evals](evals/nadia-lentera).
 
-```mermaid
-flowchart LR
-    A[Notes, old CV<br>or LinkedIn] --> B[(wfa-master.md<br>confirmed facts)]
-    B --> C[Default CV]
-    B --> D[Tailored CV]
-    P[Job posting] --> D
-    P --> R[Match report]
-    B --> R
-```
+## How it keeps to the facts
 
-1. **One file of facts.** Everything you confirm is saved in `wfa-master.md`, and each fact gets an ID.
-2. **Every line cites a fact.** Summary lines and job bullets carry the IDs of the facts behind them.
-3. **A script checks the result.** It compares names, dates and numbers in the CV with your master profile.
+Everything you confirm is saved in one file, `wfa-master.md`, where each fact has an ID. The summary and every job bullet must cite the facts behind them. A script then compares the names, dates and numbers in the CV with that file.
 
-> [!IMPORTANT]
-> The script cannot judge whether wording exaggerates. Read your CV before you send it.
+The script cannot tell when wording exaggerates. Read your CV before you send it.
 
 ## Templates
 
@@ -132,11 +114,6 @@ See the [full template list](references/templates.md).
 
 ## Use the scripts directly
 
-<details>
-<summary><b>Show the commands</b></summary>
-
-<br>
-
 ```bash
 python3 scripts/build_cv.py --list finance
 python3 scripts/build_cv.py --show harvard-finance
@@ -146,20 +123,15 @@ python3 scripts/check_cv.py cv.json wfa-master.md --pdf out/CV_Name_Default.pdf
 
 The `cv.json` format is described in [SKILL.md](SKILL.md).
 
-</details>
-
 ## Privacy
 
-> [!WARNING]
-> Your master profile and CVs contain personal data. Keep them outside this folder. `.gitignore` blocks the usual file names as a safeguard.
+Your master profile and CVs contain personal data, so keep them outside this folder. `.gitignore` blocks the usual file names as a safeguard. All people and companies in `evals/`, the previews and the illustrations are fictional.
 
-All people and companies in `evals/`, the previews and the animations are fictional.
+## Limits
 
-## Good to know
-
-- **Not affiliated** with or endorsed by Harvard, Stanford or MIT. The school templates follow the section plans of their published samples. Fonts and rules are chosen within each school's guidance, so they are not exact copies.
-- **Not yet tested:** `/wfa update`, photos, and postings supplied as a PDF, screenshot or URL.
+- wfa is not affiliated with or endorsed by Harvard, Stanford or MIT. The school templates follow the section plans of their published samples. Fonts and rules are chosen within each school's guidance, so they are not exact copies.
+- Not yet tested: `/wfa update`, photos, and postings supplied as a PDF, screenshot or URL.
 
 ## License
 
-Released under the [MIT License](LICENSE), © 2026 Bahrul Bangsawan.
+[MIT](LICENSE), © 2026 Bahrul Bangsawan
