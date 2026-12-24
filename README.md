@@ -10,30 +10,25 @@ A Claude skill that builds your CV as PDF and DOCX, then tailors it to each job 
 [![Output: PDF and DOCX](https://img.shields.io/badge/output-PDF%20%2B%20DOCX-17233A?style=flat-square)](#use-the-scripts-directly)
 [![License: MIT](https://img.shields.io/badge/license-MIT-17233A?style=flat-square)](LICENSE)
 
-[Install](#install) · [Commands](#commands) · [Templates](#templates) · [How it works](#how-it-works) · [Privacy](#privacy)
-
-<img src="assets/readme/hero.svg" width="100%" alt="Animation: facts are highlighted in rough notes, then appear as CV lines, each tagged with the ID of the fact behind it">
+[Installation](#installation) · [Commands](#commands) · [Templates](#templates) · [How it works](#how-it-works) · [Privacy](#privacy)
 
 </div>
 
-## Install
+## Installation
 
-**Claude Code**
+**1. Add the skill**
 
 ```bash
-git clone https://github.com/bahrulbangsawan/wfa ~/.claude/skills/wfa
+npx skills add bahrulbangsawan/wfa
 ```
 
-**Claude app**: [download the ZIP](https://github.com/bahrulbangsawan/wfa/archive/refs/heads/main.zip) and upload it as a skill, if your plan or organization allows custom skills.
+This uses the [skills CLI](https://github.com/vercel-labs/skills), needs Node.js, and asks which agent to install to. To install for Claude Code in all your projects without questions:
 
-Then type `/wfa` and paste your notes, an old CV or your LinkedIn profile.
+```bash
+npx skills add bahrulbangsawan/wfa -g -a claude-code -y
+```
 
-<details>
-<summary><b>Requirements</b></summary>
-
-<br>
-
-Python 3 with `python-docx`, LibreOffice, and poppler (`pdftotext`, `pdftoppm`). On macOS with Homebrew:
+**2. Install what it needs to make PDFs** (macOS with Homebrew)
 
 ```bash
 python3 -m pip install python-docx
@@ -41,9 +36,27 @@ brew install poppler
 brew install --cask libreoffice
 ```
 
-If pip reports an externally managed environment, install `python-docx` in a virtual environment.
+On other systems, install Python 3 with `python-docx`, LibreOffice and poppler (`pdftotext`, `pdftoppm`). If pip reports an externally managed environment, install `python-docx` in a virtual environment.
+
+**3. Start**
+
+Open your agent, type `/wfa`, and paste your notes, an old CV or your LinkedIn profile.
+
+<details>
+<summary><b>Update, remove or install another way</b></summary>
+
+<br>
+
+| Task | How |
+|---|---|
+| Update a global install | `npx skills update wfa -g` |
+| Remove a global install | `npx skills remove wfa -g` |
+| Install with git | `git clone https://github.com/bahrulbangsawan/wfa ~/.claude/skills/wfa` |
+| Claude app | [Download the ZIP](https://github.com/bahrulbangsawan/wfa/archive/refs/heads/main.zip) and upload it as a skill, if your plan or organization allows custom skills |
 
 </details>
+
+<img src="assets/readme/hero.svg" width="100%" alt="Animation: facts are highlighted in rough notes, then appear as CV lines, each tagged with the ID of the fact behind it">
 
 ## Commands
 
