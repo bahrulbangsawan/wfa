@@ -1,0 +1,12 @@
+#!/bin/bash
+# Stands in for the vendored CLI. Logs to its own folder, and "open" takes until the file "lanjut" is there.
+DIR="$(cd "$(dirname "$0")" && pwd)"
+echo "$1" >> "$DIR/perintah"
+case "$1" in
+  setup) echo '{"ok":true,"ready":true}' ;;
+  tabs) echo '{"ok":true,"windows":[]}' ;;
+  open)
+    for _ in {1..400}; do [[ -e "$DIR/lanjut" || ! -d "$DIR" ]] && break; sleep 0.025; done
+    echo '{"ok":true,"windowId":7,"tab":1}' ;;
+  *) echo '{"ok":true}' ;;
+esac
